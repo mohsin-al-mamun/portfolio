@@ -7,9 +7,9 @@
   align-items: center;
 }
 
-.copy { font-size: 0.63rem; color: var(--bg4); font-family: var(--font-mono); }
+.copy { font-size: var(--fs-xs); color: var(--bg4); font-family: var(--font-mono); }
 
 .links { display: flex; gap: 16px; }
 
-.links a { font-size: 0.63rem; color: var(--mid); font-family: var(--font-mono); transition: color 0.2s; }
+.links a { font-size: var(--fs-xs); color: var(--mid); font-family: var(--font-mono); transition: color 0.2s; }
 .links a:hover { color: var(--light); }

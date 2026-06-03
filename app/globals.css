@@ -15,6 +15,13 @@
   --mid2:  #888888;
   --light: #F2F2F2;
   --acc:   #F4031B;
+
+  --fs-xs:   0.875rem;
+  --fs-sm:   1rem;
+  --fs-md:   1.125rem;
+  --fs-base: 1.25rem;
+  --fs-xl:   2rem;
+  --fs-2xl:  3.75rem;
 }
 
 [data-theme="light"] {
@@ -76,7 +83,7 @@ footer { border-top: 0.5px solid var(--bg4); }
 }
 
 .sec-label {
-  font-size: 0.63rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--mid);

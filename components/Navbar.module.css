@@ -19,7 +19,7 @@
 
 .logoName {
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: var(--fs-md);
   color: var(--mid2);
   letter-spacing: 0.04em;
 }
@@ -31,7 +31,7 @@
 }
 
 .links a {
-  font-size: 0.7rem;
+  font-size: var(--fs-sm);
   color: var(--mid);
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -63,7 +63,7 @@
 }
 
 .toggle span {
-  font-size: 0.65rem;
+  font-size: var(--fs-xs);
   color: var(--mid);
   font-family: var(--font-mono);
 }

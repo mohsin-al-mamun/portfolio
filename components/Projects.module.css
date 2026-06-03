@@ -1,7 +1,12 @@
 .grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@keyframes cardIn {
+  from { opacity: 0; transform: scale(0.96) translateY(14px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
 }
 
 .card {
@@ -13,12 +18,18 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  opacity: 0;
 }
 
 .card:hover { border-color: var(--mid); }
 
+.visible .card {
+  animation: cardIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+
 .preview {
-  height: 140px;
+  height: 240px;
   background: var(--bg);
   border-bottom: 0.5px solid var(--bg4);
   display: flex;
@@ -39,38 +50,24 @@
   gap: 6px;
 }
 
-.bar {
-  height: 3px;
-  border-radius: 2px;
-  background: var(--bg4);
-}
+.bar { height: 3px; border-radius: 2px; background: var(--bg4); }
 
 .body {
-  padding: 12px 14px;
+  padding: 16px 18px;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
-.title {
-  font-size: 0.88rem;
-  font-weight: 500;
-  color: var(--light);
-  margin-bottom: 4px;
-}
+.title { font-size: var(--fs-base); font-weight: 500; color: var(--light); margin-bottom: 6px; }
 
-.desc {
-  font-size: 0.72rem;
-  color: var(--mid);
-  line-height: 1.55;
-  margin-bottom: 10px;
-}
+.desc { font-size: var(--fs-md); color: var(--mid2); font-weight: 400; line-height: 1.6; margin-bottom: 12px; }
 
 .tags { display: flex; gap: 5px; flex-wrap: wrap; }
 
 .tag {
-  font-size: 0.6rem;
-  padding: 2px 7px;
+  font-size: var(--fs-sm);
+  padding: 2px 8px;
   border-radius: 2px;
   font-family: var(--font-mono);
   background: var(--bg3);
@@ -78,20 +75,15 @@
   letter-spacing: 0.03em;
 }
 
-.links {
-  display: flex;
-  gap: 7px;
-  margin-top: auto;
-  padding-top: 10px;
-}
+.links { display: flex; gap: 7px; margin-top: auto; padding-top: 12px; }
 
 .link {
-  font-size: 0.62rem;
+  font-size: var(--fs-sm);
   color: var(--mid);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   border: 0.5px solid var(--bg4);
-  padding: 3px 9px;
+  padding: 4px 10px;
   border-radius: 2px;
   font-family: var(--font-mono);
   transition: color 0.2s, border-color 0.2s;
@@ -101,5 +93,5 @@
 :global([data-theme="light"]) .link:hover { color: #1A1A1A; }
 
 @media (max-width: 768px) {
-  .grid { grid-template-columns: repeat(2, 1fr); }
+  .grid { grid-template-columns: 1fr; }
 }

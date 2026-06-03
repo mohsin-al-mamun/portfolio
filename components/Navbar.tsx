@@ -35,7 +35,7 @@ export default function Navbar() {
           aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
         >
           <div className={styles.dot} style={{ background: isDark ? 'var(--bg4)' : '#F4031B' }} />
-          <span>{isDark ? 'Dark' : 'Light'}</span>
+          <span>{isDark ? 'Light mode' : 'Dark mode'}</span>
         </button>
       </div>
     </header>

@@ -10,7 +10,7 @@
 }
 
 .name {
-  font-size: 1.65rem;
+  font-size: var(--fs-xl);
   font-family: var(--font-mono);
   color: var(--mid2);
   letter-spacing: 0.04em;
@@ -18,7 +18,7 @@
 }
 
 .eyebrow {
-  font-size: 0.68rem;
+  font-size: var(--fs-sm);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--mid);
@@ -28,7 +28,7 @@
 
 .title {
   font-family: var(--font-display);
-  font-size: 3.4rem;
+  font-size: var(--fs-2xl);
   line-height: 1.08;
   color: var(--light);
   margin-bottom: 0.75rem;
@@ -37,7 +37,7 @@
 .title em { font-style: italic; color: var(--light); }
 
 .sub {
-  font-size: 0.95rem;
+  font-size: var(--fs-base);
   color: var(--mid);
   line-height: 1.85;
   max-width: 400px;
@@ -52,7 +52,7 @@
   color: #F2F2F2;
   padding: 12px 26px;
   border-radius: 3px;
-  font-size: 0.72rem;
+  font-size: var(--fs-sm);
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -71,7 +71,7 @@
   color: var(--mid);
   padding: 12px 26px;
   border-radius: 3px;
-  font-size: 0.72rem;
+  font-size: var(--fs-sm);
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -108,7 +108,7 @@
 
 .file {
   margin-left: auto;
-  font-size: 0.58rem;
+  font-size: var(--fs-xs);
   font-family: var(--font-mono);
   color: var(--bg4);
   letter-spacing: 0.04em;
@@ -117,7 +117,7 @@
 .body {
   padding: 1.25rem 1.4rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: var(--fs-sm);
   line-height: 1.9;
 }
 
@@ -145,7 +145,7 @@
 
 .termText {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: var(--fs-xs);
   color: var(--mid);
 }
 

@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import ScrollReveal from './ScrollReveal'
+import ProjectGrid from './ProjectGrid'
 import styles from './Projects.module.css'
 
 const projects = [
@@ -44,44 +44,46 @@ export default function Projects() {
     <div className="section-full" id="projects">
       <div className="section-inner">
         <div className="sec-label">Featured Projects</div>
-        <div className={styles.grid}>
-          {projects.map((p) => (
-            <ScrollReveal key={p.title}>
-              <article className={styles.card}>
-                <div className={styles.preview} aria-hidden="true">
-                  {p.preview ? (
-                    <Image
-                      src={p.preview}
-                      alt={`${p.title} screenshot`}
-                      width={1280}
-                      height={800}
-                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
-                    />
-                  ) : (
-                    <div className={styles.previewInner}>
-                      {(p.bars ?? []).map((w, i) => (
-                        <div key={i} className={styles.bar} style={{ width: `${w}%` }} />
-                      ))}
-                    </div>
-                  )}
-                </div>
-                <div className={styles.body}>
-                  <div className={styles.title}>{p.title}</div>
-                  <div className={styles.desc}>{p.desc}</div>
-                  <div className={styles.tags}>
-                    {p.tags.map((t) => (
-                      <span key={t} className={styles.tag}>{t}</span>
+        <ProjectGrid>
+          {projects.map((p, i) => (
+            <article
+              key={p.title}
+              className={styles.card}
+              style={{ '--i': i } as React.CSSProperties}
+            >
+              <div className={styles.preview} aria-hidden="true">
+                {p.preview ? (
+                  <Image
+                    src={p.preview}
+                    alt={`${p.title} screenshot`}
+                    width={1280}
+                    height={800}
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
+                  />
+                ) : (
+                  <div className={styles.previewInner}>
+                    {(p.bars ?? []).map((w, j) => (
+                      <div key={j} className={styles.bar} style={{ width: `${w}%` }} />
                     ))}
                   </div>
-                  <div className={styles.links}>
-                    <a href={p.live} className={styles.link} target="_blank" rel="noopener noreferrer">Live ↗</a>
-                    <a href={p.github} className={styles.link} target="_blank" rel="noopener noreferrer">GitHub</a>
-                  </div>
+                )}
+              </div>
+              <div className={styles.body}>
+                <div className={styles.title}>{p.title}</div>
+                <div className={styles.desc}>{p.desc}</div>
+                <div className={styles.tags}>
+                  {p.tags.map((t) => (
+                    <span key={t} className={styles.tag}>{t}</span>
+                  ))}
                 </div>
-              </article>
-            </ScrollReveal>
+                <div className={styles.links}>
+                  <a href={p.live} className={styles.link} target="_blank" rel="noopener noreferrer">Live ↗</a>
+                  <a href={p.github} className={styles.link} target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
           ))}
-        </div>
+        </ProjectGrid>
       </div>
     </div>
   )
