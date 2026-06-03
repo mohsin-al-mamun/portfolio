@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import ScrollReveal from './ScrollReveal'
+import styles from './Projects.module.css'
 
 const projects = [
   {
@@ -43,11 +44,11 @@ export default function Projects() {
     <div className="section-full" id="projects">
       <div className="section-inner">
         <div className="sec-label">Featured Projects</div>
-        <div className="proj-grid">
+        <div className={styles.grid}>
           {projects.map((p) => (
             <ScrollReveal key={p.title}>
-              <article className="proj-card">
-                <div className="proj-preview" aria-hidden="true">
+              <article className={styles.card}>
+                <div className={styles.preview} aria-hidden="true">
                   {p.preview ? (
                     <Image
                       src={p.preview}
@@ -57,24 +58,24 @@ export default function Projects() {
                       style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
                     />
                   ) : (
-                    <div className="proj-preview-inner">
+                    <div className={styles.previewInner}>
                       {(p.bars ?? []).map((w, i) => (
-                        <div key={i} className="proj-bar" style={{ width: `${w}%` }} />
+                        <div key={i} className={styles.bar} style={{ width: `${w}%` }} />
                       ))}
                     </div>
                   )}
                 </div>
-                <div className="proj-body">
-                  <div className="proj-title">{p.title}</div>
-                  <div className="proj-desc">{p.desc}</div>
-                  <div className="proj-tags">
+                <div className={styles.body}>
+                  <div className={styles.title}>{p.title}</div>
+                  <div className={styles.desc}>{p.desc}</div>
+                  <div className={styles.tags}>
                     {p.tags.map((t) => (
-                      <span key={t} className="tag">{t}</span>
+                      <span key={t} className={styles.tag}>{t}</span>
                     ))}
                   </div>
-                  <div className="proj-links">
-                    <a href={p.live} className="proj-link" target="_blank" rel="noopener noreferrer">Live ↗</a>
-                    <a href={p.github} className="proj-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <div className={styles.links}>
+                    <a href={p.live} className={styles.link} target="_blank" rel="noopener noreferrer">Live ↗</a>
+                    <a href={p.github} className={styles.link} target="_blank" rel="noopener noreferrer">GitHub</a>
                   </div>
                 </div>
               </article>

@@ -1,4 +1,5 @@
 import ScrollReveal from './ScrollReveal'
+import styles from './About.module.css'
 
 export default function About() {
   return (
@@ -6,8 +7,8 @@ export default function About() {
       <div className="section-inner">
         <div className="sec-label">About Me</div>
         <ScrollReveal>
-          <div className="about-grid">
-            <div className="about-text">
+          <div className={styles.grid}>
+            <div className={styles.text}>
               <p>
                 I&apos;m <strong>Mohsin Al-Mamun</strong>, a full-stack web developer based in{' '}
                 <strong>Bangladesh</strong>, focused on building meaningful digital products — from
@@ -20,10 +21,10 @@ export default function About() {
                 work.
               </p>
             </div>
-            <div className="about-photo" aria-label="Photo placeholder">
-              <div className="about-photo-placeholder">
-                <div className="about-photo-init">M.</div>
-                <div className="about-photo-lbl">// photo here</div>
+            <div className={styles.photo} aria-label="Photo placeholder">
+              <div className={styles.placeholder}>
+                <div className={styles.init}>M.</div>
+                <div className={styles.label}>// photo here</div>
               </div>
             </div>
           </div>

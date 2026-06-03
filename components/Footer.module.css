@@ -1,0 +1,15 @@
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.4rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.copy { font-size: 0.63rem; color: var(--bg4); font-family: var(--font-mono); }
+
+.links { display: flex; gap: 16px; }
+
+.links a { font-size: 0.63rem; color: var(--mid); font-family: var(--font-mono); transition: color 0.2s; }
+.links a:hover { color: var(--light); }
