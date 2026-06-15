@@ -12,7 +12,7 @@ export default function About() {
               <p>
                 I&apos;m <strong>Mohsin Al-Mamun</strong>, a full-stack web developer based in{' '}
                 <strong>Bangladesh</strong>, focused on building meaningful digital products — from
-                Islamic educational tools to personal productivity apps.
+                SaaS tools to personal productivity apps.
               </p>
               <p>
                 My stack of choice is{' '}
