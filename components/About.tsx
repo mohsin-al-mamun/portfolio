@@ -21,11 +21,8 @@ export default function About() {
                 work.
               </p>
             </div>
-            <div className={styles.photo} aria-label="Photo placeholder">
-              <div className={styles.placeholder}>
-                <div className={styles.init}>M.</div>
-                <div className={styles.label}>// photo here</div>
-              </div>
+            <div className={styles.photo}>
+              <img src="/photo.png" alt="Mohsin Al-Mamun" />
             </div>
           </div>
         </ScrollReveal>

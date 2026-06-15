@@ -15,7 +15,7 @@ const projects = [
     title: 'DevMap',
     desc: 'Complete ordered roadmap to senior engineer level — React, Next.js, DSA, system design, databases, AI, and security.',
     tags: ['Next.js', 'TypeScript', 'CSS'],
-    preview: '/preview-devmap.png',
+    preview: '/preview-devmap-2.png',
     live: 'https://developers-road-map.vercel.app/',
     github: 'https://github.com/mohsin-al-mamun/developers-road-map',
   },
@@ -77,7 +77,7 @@ export default function Projects() {
                   ))}
                 </div>
                 <div className={styles.links}>
-                  <a href={p.live} className={styles.link} target="_blank" rel="noopener noreferrer">Live ↗</a>
+                  <a href={p.live} className={`${styles.link} live-btn`} target="_blank" rel="noopener noreferrer">Live ↗</a>
                   <a href={p.github} className={styles.link} target="_blank" rel="noopener noreferrer">GitHub</a>
                 </div>
               </div>

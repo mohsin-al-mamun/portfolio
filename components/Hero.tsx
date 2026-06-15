@@ -47,7 +47,7 @@ export default function Hero() {
         <div className={styles.term}>
           <div className={styles.termDot} />
           <span className={styles.termText}>
-            ~$ <span>next dev</span> --ready on localhost:3000<span className={styles.cursor} />
+            ~$ <span>next dev</span> --ready on localhost:3000<span className={`${styles.cursor} hero-cursor`} />
           </span>
         </div>
       </div>

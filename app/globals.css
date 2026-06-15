@@ -112,3 +112,32 @@ footer { border-top: 0.5px solid var(--bg4); }
 @media (max-width: 768px) {
   .section-full .section-inner { padding: 2.5rem 1.5rem; }
 }
+
+@keyframes liveDotPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.live-btn::before {
+  content: '' !important;
+  display: inline-block !important;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4ade80;
+  margin-right: 6px;
+  animation: liveDotPulse 2s ease-in-out infinite;
+}
+
+.logo-dot {
+  animation: liveDotPulse 2s ease-in-out infinite !important;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.hero-cursor {
+  animation: blink 1s step-end infinite !important;
+}

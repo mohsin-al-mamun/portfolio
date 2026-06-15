@@ -15,7 +15,7 @@ export default function Navbar() {
             <circle cx="18" cy="16" r="14" stroke="var(--bg4)" strokeWidth="1.2" />
             <path d="M4 31 L4 5 L18 19 L32 5 L32 31" fill="var(--light)" stroke="var(--light)" strokeWidth="0.5" strokeLinejoin="round" />
             <path d="M12 31 L24 31" stroke="var(--bg)" strokeWidth="5.5" />
-            <circle cx="18" cy="35" r="3.5" fill="#F4031B" />
+            <circle cx="18" cy="35" r="3.5" fill="#F4031B" className={styles.logoDot} />
           </svg>
           <span className={styles.logoName}>Al-Mamun</span>
         </div>
