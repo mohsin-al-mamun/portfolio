@@ -20,22 +20,12 @@ const projects = [
     github: 'https://github.com/mohsin-al-mamun/developers-road-map',
   },
   {
-    title: 'MBook',
-    desc: 'Personal library tracker for Islamic texts, literature, and history with auth.',
-    tags: ['Next.js', 'Prisma', 'BetterAuth', 'TypeScript'],
-    preview: null,
-    bars: [75, 60, 80],
-    live: '#',
-    github: '#',
-  },
-  {
-    title: 'Watch Journal',
-    desc: 'Watch collection tracker with CSS watch faces, journal entries, and specs grid.',
-    tags: ['React 19', 'Vite', 'CSS Modules'],
-    preview: null,
-    bars: [85, 50, 65],
-    live: '#',
-    github: '#',
+    title: 'Internals',
+    desc: 'Interactive deep-learning platform for PostgreSQL, MongoDB, Redis, Linux, and Docker — 133 lessons across 4 progressive tracks.',
+    tags: ['Next.js', 'TypeScript', 'CSS'],
+    preview: '/preview-internals.png',
+    live: 'https://internals-beta.vercel.app/',
+    github: 'https://github.com/mohsin-al-mamun/internals',
   },
 ]
 
