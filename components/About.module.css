@@ -40,5 +40,5 @@
 
 @media (max-width: 768px) {
   .grid { grid-template-columns: 1fr; }
-  .photo { aspect-ratio: 4/3; max-height: 260px; }
+  .photo { aspect-ratio: 3/4; }
 }
