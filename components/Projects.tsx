@@ -42,21 +42,13 @@ export default function Projects() {
               style={{ '--i': i } as React.CSSProperties}
             >
               <div className={styles.preview} aria-hidden="true">
-                {p.preview ? (
-                  <Image
-                    src={p.preview}
-                    alt={`${p.title} screenshot`}
-                    width={1280}
-                    height={800}
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
-                  />
-                ) : (
-                  <div className={styles.previewInner}>
-                    {(p.bars ?? []).map((w, j) => (
-                      <div key={j} className={styles.bar} style={{ width: `${w}%` }} />
-                    ))}
-                  </div>
-                )}
+                <Image
+                  src={p.preview}
+                  alt={`${p.title} screenshot`}
+                  width={1280}
+                  height={800}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
+                />
               </div>
               <div className={styles.body}>
                 <div className={styles.title}>{p.title}</div>
