@@ -9,6 +9,15 @@ export default function Contact() {
       <div className="section-inner">
         <div className="sec-label">Contact</div>
         <ScrollReveal>
+          <div className={styles.availability}>
+            <div className={styles.availDot} aria-hidden="true" />
+            <span className={styles.availText}>Available for new opportunities</span>
+            <div className={styles.openTo}>
+              <span>Full-time</span>
+              <span>Remote</span>
+              <span>Freelance</span>
+            </div>
+          </div>
           <div className={styles.grid}>
             <div className={styles.items}>
               <div className={styles.item}>

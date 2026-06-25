@@ -1,0 +1,107 @@
+.timeline {
+  margin-bottom: 3rem;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 2rem;
+  padding: 1.75rem 0;
+  border-top: 0.5px solid var(--bg4);
+}
+
+.entry:last-child {
+  border-bottom: 0.5px solid var(--bg4);
+}
+
+.meta {
+  padding-top: 4px;
+}
+
+.duration {
+  font-size: var(--fs-xs);
+  color: var(--mid);
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.role {
+  font-size: var(--fs-base);
+  font-weight: 500;
+  color: var(--light);
+  margin-bottom: 3px;
+}
+
+.company {
+  font-size: var(--fs-sm);
+  color: var(--acc);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.875rem;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.list li {
+  font-size: var(--fs-md);
+  color: var(--mid);
+  line-height: 1.7;
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--bg4);
+}
+
+.edu {
+  padding-top: 2rem;
+}
+
+.eduLabel {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mid);
+  font-family: var(--font-mono);
+  margin-bottom: 0.875rem;
+}
+
+.eduRow {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+}
+
+.eduDegree {
+  font-size: var(--fs-base);
+  font-weight: 500;
+  color: var(--light);
+}
+
+.eduInst {
+  font-size: var(--fs-sm);
+  color: var(--mid);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 768px) {
+  .entry {
+    grid-template-columns: 1fr;
+    gap: 0.375rem;
+  }
+
+  .eduRow {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}

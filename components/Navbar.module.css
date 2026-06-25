@@ -4,6 +4,18 @@
   z-index: 100;
   background: var(--bg);
   border-bottom: 0.5px solid var(--bg4);
+  overflow: hidden;
+}
+
+.progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--acc);
+  transition: width 0.08s linear;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .inner {
@@ -37,9 +49,24 @@
   text-transform: uppercase;
   font-family: var(--font-mono);
   transition: color 0.2s;
+  position: relative;
 }
 
 .links a:hover { color: var(--light); }
+
+.links .activeLink {
+  color: var(--light);
+}
+
+.links .activeLink::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--acc);
+}
 
 .toggle {
   display: flex;

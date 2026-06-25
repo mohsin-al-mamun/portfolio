@@ -64,6 +64,7 @@ footer { border-top: 0.5px solid var(--bg4); }
 .delay-3 { animation-delay: 0.35s; }
 .delay-4 { animation-delay: 0.5s; }
 .delay-5 { animation-delay: 0.65s; }
+.delay-6 { animation-delay: 0.85s; }
 
 /* ScrollReveal — classList.add('visible') uses bare string, must stay global */
 .reveal {
